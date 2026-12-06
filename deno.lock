@@ -8,8 +8,8 @@
     "jsr:@std/toml@1.0.11": "1.0.11",
     "npm:@commitlint/config-conventional@21.3.0": "21.3.0",
     "npm:@commitlint/lint@21.3.0": "21.3.0",
-    "npm:@cto.af/linewrap@5.0.1": "5.0.1",
-    "npm:@cto.af/string-width@6.0.1": "6.0.1",
+    "npm:@cto.af/linewrap@5.0.2": "5.0.2",
+    "npm:@cto.af/string-width@6.0.2": "6.0.2",
     "npm:commander@15.1.0": "15.1.0",
     "npm:conventional-changelog-conventionalcommits@10.4.1": "10.4.1",
     "npm:diff@9.0.0": "9.0.0",
@@ -114,15 +114,15 @@
         "@cto.af/unicode-trie-runtime"
       ]
     },
-    "@cto.af/linewrap@5.0.1": {
-      "integrity": "sha512-ibhq+Xm6nuRcFkEyit4SO7NaD+HgEwwWUCE2af9xILoIIEPa29YNcR4dtPcHV0NODphjwb146NTBZeVtz0r9pA==",
+    "@cto.af/linewrap@5.0.2": {
+      "integrity": "sha512-5PeuEWqwKRAbcOC8RQPByrhbf4dWUwyJnIMIe/YwPZU4QE0uNFn7diDNcCRLotHhL1mE1Sh4o+dd8qmEoQLElA==",
       "dependencies": [
         "@cto.af/linebreak",
         "@cto.af/string-width"
       ]
     },
-    "@cto.af/string-width@6.0.1": {
-      "integrity": "sha512-vHzZIQDN67jxyjea9J4GUJiPYls0upYhjSiQ39mERf1qOkLFbufBRBuREq0ccN8aiTK68cI0Cx/E5ucLh+h3Xg==",
+    "@cto.af/string-width@6.0.2": {
+      "integrity": "sha512-T2py8AVKu0nnFGsADJQerhByzEpWjMhgiDdKt1Xj9UAPJRIUis9BU9849tFp4CFr9wE+HVZCp+p46Vz5fhZ+ow==",
       "dependencies": [
         "@cto.af/unicode-trie-runtime",
         "ansi-regex",
@@ -173,8 +173,8 @@
     "@types/unist@2.0.11": {
       "integrity": "sha512-CmBKiL6NNo/OqgmMn95Fk9Whlp2mtvIv+KNpQKN2F4SjvrEesubTRWGYSg+BnWZOnlCaSTU1sMpsBOzgbYhnsA=="
     },
-    "ansi-regex@6.5.0": {
-      "integrity": "sha512-zhvbbbdt1kbw7EJ9OQoxmQcuaNR9P5kTj7e/YdmOSU10aHWbycofJxA6jKfoEy3vlLdctOF9ZHaxLtmSm998wQ=="
+    "ansi-regex@6.6.0": {
+      "integrity": "sha512-XZ5apbzreCbXSKwPjJstu8R0zOi247w3XYwWxtwBXgpZrCyc1Ka7p9/xY0A9/diMewmHbEKz+FIraWaEWjlN5g=="
     },
     "argparse@3.0.4": {
       "integrity": "sha512-fwWK3Zq22l4XJJjx5mcBHGikIk+hJqO+32dPm0Jur7+rtG5x1scOjSfdT9ZKeWHPpsya/l0HHK4tDImBkTrtvA=="
@@ -775,8 +775,8 @@
       "jsr:@std/toml@1.0.11",
       "npm:@commitlint/config-conventional@21.3.0",
       "npm:@commitlint/lint@21.3.0",
-      "npm:@cto.af/linewrap@5.0.1",
-      "npm:@cto.af/string-width@6.0.1",
+      "npm:@cto.af/linewrap@5.0.2",
+      "npm:@cto.af/string-width@6.0.2",
       "npm:commander@15.1.0",
       "npm:conventional-changelog-conventionalcommits@10.4.1",
       "npm:diff@9.0.0",
