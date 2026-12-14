@@ -359,8 +359,8 @@
       ],
       "bin": true
     },
-    "linkify-it@6.1.0": {
-      "integrity": "sha512-wJ/TwpSDTLepCrQoYWYIExIKg5Zchex2Nn5yk2mFnB+6PtdkHtyLx742md9csRjjOnGkKIS/RrbY7l8D6gT9Vw==",
+    "linkify-it@6.1.1": {
+      "integrity": "sha512-4B7ffcyxUpKrsCI6Ddj7Mi2t/qFEJ19jlm6NGczifhnKjEaxYdQuasT3XVUrzuL9vwP4GBP+Vjuz5iPew/ftsg==",
       "dependencies": [
         "uc.micro"
       ]
