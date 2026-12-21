@@ -18,7 +18,7 @@
 		"diff": "npm:diff@9.0.0",
 		"just-git": "npm:just-git@1.10.0",
 		"markdownlint": "npm:markdownlint@0.42.2",
-		"markdownlint-cli2": "npm:markdownlint-cli2@0.24.2",
+		"markdownlint-cli2": "npm:markdownlint-cli2@0.25.0",
 		"micromark": "npm:micromark@4.0.3",
 		"micromark-extension-gfm": "npm:micromark-extension-gfm@3.0.0",
 		"picocolors": "npm:picocolors@1.1.1",
