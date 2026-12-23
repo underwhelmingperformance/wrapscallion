@@ -11,7 +11,7 @@
     "npm:@cto.af/linewrap@5.0.2": "5.0.2",
     "npm:@cto.af/string-width@6.0.2": "6.0.2",
     "npm:commander@15.1.0": "15.1.0",
-    "npm:conventional-changelog-conventionalcommits@10.4.2": "10.4.2",
+    "npm:conventional-changelog-conventionalcommits@10.4.3": "10.4.3",
     "npm:diff@9.0.0": "9.0.0",
     "npm:just-git@1.10.0": "1.10.0",
     "npm:markdownlint-cli2@0.25.0": "0.25.0",
@@ -209,8 +209,8 @@
         "@conventional-changelog/template"
       ]
     },
-    "conventional-changelog-conventionalcommits@10.4.2": {
-      "integrity": "sha512-kc3D84Ljlocr3NR2vvz0CNoaZAjHZq2T6dN61gsXB81jowO9nc1ucQr3xmVPnwfyfABWi3gf3eUbN0ZoF8/iHw==",
+    "conventional-changelog-conventionalcommits@10.4.3": {
+      "integrity": "sha512-QdZaVUsgAa2TGNmpiUi+oIcqW/jL4q2N4hoG9z6qoTk7LRY7/+PLBeDEqkdVtXTan1LRF7utdp3tOONOkmb+6w==",
       "dependencies": [
         "@conventional-changelog/template"
       ]
@@ -778,7 +778,7 @@
       "npm:@cto.af/linewrap@5.0.2",
       "npm:@cto.af/string-width@6.0.2",
       "npm:commander@15.1.0",
-      "npm:conventional-changelog-conventionalcommits@10.4.2",
+      "npm:conventional-changelog-conventionalcommits@10.4.3",
       "npm:diff@9.0.0",
       "npm:just-git@1.10.0",
       "npm:markdownlint-cli2@0.25.0",
