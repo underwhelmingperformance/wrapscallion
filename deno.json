@@ -14,7 +14,7 @@
 		"@std/cli/unstable-spinner": "jsr:@std/cli@1.0.32/unstable-spinner",
 		"@std/toml": "jsr:@std/toml@1.0.11",
 		"commander": "npm:commander@15.1.0",
-		"conventional-changelog-conventionalcommits": "npm:conventional-changelog-conventionalcommits@10.4.1",
+		"conventional-changelog-conventionalcommits": "npm:conventional-changelog-conventionalcommits@10.4.2",
 		"diff": "npm:diff@9.0.0",
 		"just-git": "npm:just-git@1.10.0",
 		"markdownlint": "npm:markdownlint@0.42.2",
