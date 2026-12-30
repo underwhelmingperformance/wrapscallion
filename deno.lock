@@ -12,7 +12,7 @@
     "npm:@cto.af/string-width@6.0.2": "6.0.2",
     "npm:commander@15.1.0": "15.1.0",
     "npm:conventional-changelog-conventionalcommits@10.4.3": "10.4.3",
-    "npm:diff@9.0.0": "9.0.0",
+    "npm:diff@10.0.1": "10.0.1",
     "npm:just-git@1.10.0": "1.10.0",
     "npm:markdownlint-cli2@0.25.0": "0.25.0",
     "npm:markdownlint@0.42.2": "0.42.2",
@@ -244,8 +244,8 @@
         "dequal"
       ]
     },
-    "diff@9.0.0": {
-      "integrity": "sha512-svtcdpS8CgJyqAjEQIXdb3OjhFVVYjzGAPO8WGCmRbrml64SPw/jJD4GoE98aR7r25A0XcgrK3F02yw9R/vhQw=="
+    "diff@10.0.1": {
+      "integrity": "sha512-fWUzbsVHDNoW/++dd0s3nrRiidk2uU12VJYV+km5D1KrDmYeBytG2aNcdHQqB/M2dHGBtrKAV2/sFVCvk1392w=="
     },
     "emoji-regex@11.0.0": {
       "integrity": "sha512-2qQtc7syPcJmvF7BfKxBvwgvhzDth6u3q23+Jr4JOQUcmMGgmj7B4/ePZ2DmOhrrb77S8kMNHq2kilVASysfqA=="
@@ -779,7 +779,7 @@
       "npm:@cto.af/string-width@6.0.2",
       "npm:commander@15.1.0",
       "npm:conventional-changelog-conventionalcommits@10.4.3",
-      "npm:diff@9.0.0",
+      "npm:diff@10.0.1",
       "npm:just-git@1.10.0",
       "npm:markdownlint-cli2@0.25.0",
       "npm:markdownlint@0.42.2",
